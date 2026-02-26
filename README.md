@@ -1,5 +1,8 @@
 # Evening Project: Linux & Git Basics
 
+#Completed: 26/2/6
+(Took 2 mins. Super easy.)
+
 ## Overview
 Practice file navigation, Bash scripting, and Git workflow.
 
