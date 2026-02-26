@@ -1,0 +1,6 @@
+Mission Log:
+- Initialize repo
+- Create files
+- Test scripts
+- Document CLI commands
+Objective: Complete Linux & Git basics exercise
